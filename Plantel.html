@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="Descubre toda la información sobre el Liceo Nacional Eduardo Mathias Lossada: noticias, servicios, actividades, actualidad, historia, misión, visión, cultura y contacto. ¡Visítanos ahora y forma parte de nosotros!" content="width=device-width, initial-scale=1.0">
+  <title>Liceo Eduardo Mathias Lossada</title>
+  <link rel="icon" href="images/Logo_Mathias.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style_plantel.css">
+</head>
+<body>
+
+<nav class="menu">
+  <section class="menu__container">
+    <div class="nav__logo">
+      <img src="./images/Logo_Mathias.png" alt="Logo institucional">
+    </div>
+    <div class="logo__text">
+      <h1 class="menu__logo">Liceo Nacional Eduardo Mathias Lossada</h1>
+      <p class="text__logo">Ser culto, inteligente y audaz es el ser del Mathiista</p>
+    </div>
+    <div class="menu__hamburguer">
+      <img src="images/menu-alt-1-svgrepo-com.svg" class="menu__img" alt="Menú">
+    </div>
+    <!-- Menú de navegación -->
+    <ul class="menu__links">
+      <li class="menu__item">
+        <a href="index.html" class="menu__link">Inicio</a>
+      </li>
+      <li class="menu__item menu__item--show">
+        <a class="menu__link">Quienes somos</a>
+        <ul class="menu__nesting">
+          <li class="menu__inside">
+            <a href="Historia.html" class="menu__link menu__link--inside">Historia</a>
+          </li>
+          <li class="menu__inside">
+            <a href="Mision y Vision.html" class="menu__link menu__link--inside">Misión y visión</a>
+          </li>
+        </ul>
+      </li>
+      <li class="menu__item menu__item--show">
+        <a class="menu__link1">Infromate</a>
+        <ul class="menu__nesting">
+          <li class="menu__inside">
+            <a href="Actualidad.html" class="menu__link1 menu__link--inside3">Actualidad</a>
+          </li>
+          <li class="menu__inside">
+            <a href="Cultura.html" class="menu__link1 menu__link--inside3">Cultura</a>
+          </li>
+          <li class="menu__inside">
+            <a href="Plantel.html" class="menu__link1 menu__link--inside3">Plantel</a>
+          </li>
+        </ul>
+      </li>
+        <li class="menu__item">
+          <a href="Contacto.html" class="menu__link">Contacto</a>
+        </li>
+    </ul>
+  </section>
+</nav>
+
+  <div class="divisor-rojo"></div>
+
+  <header>
+    <h2>Nuestro Plantel Estudiantil</h2>
+    <p>Conoce nuestras instalaciones, lugares dedicados a brindar la mejor educación.</p>
+  </header>
+
+  <section id="plantel">
+    <h2 class="group-title">La Infraestructura</h2>
+    <div class="grupo-miembros">
+      <div class="miembro" onclick="toggleInfo('info1')">
+        <img src="images/infraestructura.jpg" alt="deportes">
+        <h3>Infraestructura de 3 pisos.</h3>
+        <p></p>
+        <div class="info" id="info1">
+          <p>Nuestro liceo cuenta con una sólida infraestructura de tres niveles, diseñada para albergar cómodamente
+            aulas, laboratorios, oficinas administrativas y espacios de formación integral.
+          </p>
+        </div>
+      </div>
+      <div class="miembro" onclick="toggleInfo('info2')">
+        <img src="images/natutaleza.jpg" alt="deportes">
+        <h3>Areas verdes y de convivencia.</h3>
+        <p></p>
+        <div class="info" id="info2">
+          <p>Las zonas verdes ofrecen un entorno natural que promueve la relajación y el
+            bienestar emocional. Son espacios pensados para fortalecer los lazos entre estudiantes y fomentar el respeto
+            por el entorno.
+          </p>
+        </div>
+      </div>
+      <div class="miembro" onclick="toggleInfo('info3')">
+        <img src="images/estacionamiento.jpg" alt="deportes">
+        <h3>Estacionamiento.</h3>
+        <p></p>
+        <div class="info" id="info3">
+          <p>El estacionamiento institucional brinda comodidad y seguridad al personal docente, administrativo y
+            visitantes. Su ubicación estratégica facilita el acceso al plantel y contribuye a una gestión ordenada de la
+            movilidad.
+          </p>
+        </div>
+      </div>
+    </div>
+    <h2 class="group-title2">Departamento de Deportes y Recreacion</h2>
+    <div class="grupo-miembros">
+      <div class="miembro2" onclick="toggleInfo('info4')">
+        <img src="images/img.jpg 3.jpg" alt="deportes">
+        <h3>Cancha de Futsal #1.</h3>
+      </div>
+      <div class="miembro2" onclick="toggleInfo('info5')">
+        <img src="images/cancha2.jpg" alt="deportes">
+        <h3>Cancha de Futsal #2.</h3>
+      </div>
+      <div class="miembro2" onclick="toggleInfo('info6')">
+        <img src="images/cancha3.jpg" alt="deportes">
+        <h3>Cancha de Futsal #3.</h3>
+      </div>
+      <div class="miembro2" onclick="toggleInfo('info7')">
+        <img src="images/cancha4.jpg" alt="deportes">
+        <h3>Cancha de Futsal #4.</h3>
+      </div>
+    </div>
+    <h2 class="group-title3">Departamento de Recursos Pedagógicos</h2>
+    <div class="grupo-miembros">
+      <div class="miembro3" onclick="toggleInfo('info8')">
+        <img src="images/IMG.jpg (2).jpg" alt="Nombre del Miembro 5">
+        <h3> Centro de Informatica y Telematica.</h3>
+        <p></p>
+        <div class="info" id="info8">
+          <p>El CBIT impulsa el uso de tecnologías en el proceso educativo, brindando acceso a herramientas digitales,
+            formación en informática y apoyo a proyectos escolares.
+          </p>
+        </div>
+      </div>
+      <div class="miembro3" onclick="toggleInfo('info9')">
+        <img src="images/laboratorio.jpg" alt="Nombre del Miembro 6">
+        <h3>Laboratorio de ciencias.</h3>
+        <p></p>
+        <div class="info" id="info9">
+          <p>El laboratorio permite a los estudiantes experimentar, observar y aplicar
+            conocimientos científicos en un entorno seguro y equipado.
+          </p>
+        </div>
+      </div>
+      <div class="miembro3" onclick="toggleInfo('info10')">
+        <img src="images/Biblioteca.jpg" alt="Nombre del Miembro 5">
+        <h3> Biblioteca.</h3>
+        <p></p>
+        <div class="info" id="info10">
+          <p>Nuestra biblioteca es un centro de recursos para el estudio, la lectura y la investigación. Ofrece acceso a
+            textos académicos, literatura y materiales de consulta que enriquecen el proceso formativo.
+          </p>
+        </div>
+      </div>
+    </div>
+    <h2 class="group-title4">Espacios Comunes.</h2>
+    <div class="grupo-miembros">
+      <div class="miembro4" onclick="toggleInfo('info11')">
+        <img src="images/comedor.jpg" alt="Nombre del Miembro 7">
+        <h3>Comedor escolar.</h3>
+        <p></p>
+        <div class="info" id="info11">
+          <p>El comedor escolar forma parte del Programa de Alimentación Escolar (PAE), garantizando una nutrición
+            adecuada para nuestros estudiantes.</p>
+        </div>
+      </div>
+      <div class="miembro4" onclick="toggleInfo('info12')">
+        <img src="images/sentarse.jpg" alt="Nombre del Miembro 8">
+        <h3>Sitios para sentarse.</h3>
+        <p></p>
+        <div class="info" id="info12">
+          <p>Estos espacios están distribuidos estratégicamente en el plantel para ofrecer descanso, conversación y
+            reflexión y asi fortalecer la convivencia y el respeto mutuo.
+          </p>
+        </div>
+      </div>
+    </div>
+    <h2 class="group-title5">Ambiente y sostenibilidad.</h2>
+    <div class="grupo-miembros">
+      <div class="miembro5" onclick="toggleInfo('info13')">
+        <img src="images/plaza.jpg" alt="Nombre del Miembro 9">
+        <h3>Plaza.</h3>
+        <p></p>
+        <div class="info" id="info13">
+          <p>La plaza institucional es un espacio abierto para actividades culturales y momentos de recreación. Su
+            diseño busca integrar la comunidad educativa en un ambiente de respeto y participación.
+          </p>
+        </div>
+      </div>
+      <div class="miembro5" onclick="toggleInfo('info14')">
+        <img src="images/huerto.jpg" alt="Nombre del Miembro 10">
+        <h3>Huerto escolar.</h3>
+        <p></p>
+        <div class="info" id="info14">
+          <p>El huerto escolar fomenta el aprendizaje ecológico, la responsabilidad ambiental y el trabajo colaborativo.
+            Es una herramienta pedagógica que conecta a los estudiantes con la tierra y los valores de sostenibilidad.
+          </p>
+        </div>
+      </div>
+    </div>
+    <h2 class="group-title6">Patio techado y Tarima</h2>
+    <div class="grupo-miembros">
+      <div class="miembro6" onclick="toggleInfo('info15')">
+        <img src="images/acto civico.jpg" alt="Nombre del Miembro 15">
+        <h3>Acto civico.</h3>
+        <p></p>
+        <div class="info" id="info15">
+          <p>El patio techado es el escenario de nuestras actividades cívicas, donde se promueve el respeto a los
+            símbolos patrios, la identidad nacional y los valores ciudadanos. Es un espacio de formación integral.
+          </p>
+        </div>
+      </div>
+      <div class="miembro6" onclick="toggleInfo('info16')">
+        <img src="images/tarima.jpg" alt="progrmas">
+        <h3>Presentaciones.</h3>
+        <p></p>
+        <div class="info" id="info16">
+          <p>La tarima institucional acoge presentaciones artísticas, culturales y académicas. Es el lugar donde
+          nuestros estudiantes expresan su talento, creatividad y compromiso con la comunidad educativa.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<div class="divisor-rojo"></div>
+
+  <footer class="footer">
+    <ul class="social-icon">
+      <li class="icon-elem">
+        <a href="https://www.instagram.com/jdvegas14/" class="icon">
+          <img src="images/Instagram.svg" alt="">
+        </a>
+      </li>
+      <li class="icon-elem">
+        <a href="https://www.facebook.com/jose.vegas.7146557" class="icon">
+          <img src="images/facebook.svg" alt="">
+        </a>
+      </li>
+    </ul>
+    <ul class="menu_footer">
+      <li class="menu-elem">
+        <a href="index.html" class="menu-icon"> Inicio </a>
+      </li>
+      <li class="menu-elem">
+        <a href="Historia.html" class="menu-icon"> Historia</a>
+      </li>
+      <li class="menu-elem">
+        <a href="Actualidad.html" class="menu-icon"> Actualidad </a>
+      </li>
+      <li class="menu-elem">
+        <a href="Plantel.html" class="menu-icon"> Plantel </a>
+      </li>
+      <li class="menu-elem">
+        <a href="contacto.html" class="menu-icon"> Conocenos </a>
+      </li>
+    </ul>
+    <p class="text">®2025 | Todos los derechos reservados</p>
+  </footer>
+  <script src="js/script_plantel.js"></script>
+</body>
+</html>
